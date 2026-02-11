@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg,#ff6ec4,#7873f5);
+  overflow: hidden;
+  text-align: center;
+}
+
+/* ================= FILM ================= */
+
+.film-container {
+  position: fixed;
+  top: 80px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.film-strip {
+  display: flex;
+  width: max-content;
+  animation: moveFilm 5s linear infinite;
+}
+
+.film-strip img {
+  width: 160px;
+  height: 220px;
+  margin: 0 10px;
+  border-radius: 12px;
+  border: 3px solid #fff;
+  object-fit: cover;
+  background: #000;
+}
+
+@keyframes moveFilm {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ================= BUTTON ================= */
+
+#openBtn {
+  position: fixed;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 15px 35px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  background: hotpink;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 0 15px pink;
+}
+
+#openBtn:hover {
+  background: deeppink;
+}
+
+/* ================= LETTER ================= */
+
+.letter-box {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  width: 90%;
+  max-width: 500px;
+  background: #ffe6f0;
+  padding: 25px;
+  border-radius: 20px;
+  display: none;
+  box-shadow: 0 0 30px pink;
+  z-index: 1000;
+}
+
+.letter-box h2 {
+  color: deeppink;
+  margin-bottom: 15px;
+}
+
+#typingText {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #333;
+  min-height: 150px;
+}
+
+#closeBtn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: hotpink;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* ================= HEART ================= */
+
+.heart {
+  position: fixed;
+  bottom: -20px;
+  color: pink;
+  animation: floatUp linear;
+  pointer-events: none;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-100vh);
+    opacity: 0;
+  }
+}
